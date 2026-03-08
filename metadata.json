@@ -1,0 +1,7 @@
+{
+  "name": "As-Sadaqah Foundation",
+  "description": "A comprehensive Islamic foundation website featuring donations, project management, educational resources, and prayer times.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
